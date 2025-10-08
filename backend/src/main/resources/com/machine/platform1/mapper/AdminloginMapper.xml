@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.machine.platform1.mapper.AdminloginMapper">
+  <!--  设置resultMap类的成员变量-->
+  <resultMap id="BaseResultMap" type="com.machine.platform1.entity.Adminlogin">
+    <result column="adminName" jdbcType="NCHAR" property="adminName" />
+    <result column="adminPassword" jdbcType="NCHAR" property="adminPassword" />
+  </resultMap>
+  <insert id="insert" parameterType="com.machine.platform1.entity.Adminlogin">
+    insert into AdminLogin (adminName, adminPassword)
+    values (#{adminName,jdbcType=NCHAR}, #{adminPassword,jdbcType=NCHAR})
+  </insert>
+  <insert id="insertSelective" parameterType="com.machine.platform1.entity.Adminlogin">
+    insert into AdminLogin
+    <trim prefix="(" suffix=")" suffixOverrides=",">
+      <if test="adminName != null">
+        adminName,
+      </if>
+      <if test="adminPassword != null">
+        adminPassword,
+      </if>
+    </trim>
+    <trim prefix="values (" suffix=")" suffixOverrides=",">
+      <if test="adminName != null">
+        #{adminName,jdbcType=NCHAR},
+      </if>
+      <if test="adminPassword != null">
+        #{adminPassword,jdbcType=NCHAR},
+      </if>
+    </trim>
+  </insert>
+  <!--  resultType指定了返回值类型-->
+  <select id="findName" resultType="com.machine.platform1.entity.Adminlogin" parameterType="String">
+
+    select * from AMplatformDB.dbo.AdminLogin where adminName= #{adminName};
+  </select>
+
+
+  <select id="findAll" resultType="com.machine.platform1.entity.Adminlogin">
+    select * from  AMplatformDB.dbo.AdminLogin;
+  </select>
+</mapper>

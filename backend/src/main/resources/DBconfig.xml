@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <environments default="development">
+        <environment id="development">
+            <transactionManager type="JDBC"/>
+            <dataSource type="POOLED">
+<!--                4个核心内容，驱动，数据库地址，登录名，密码-->
+                <property name="driver" value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
+                <property name="url" value="jdbc:sqlserver://localhost;encrypt=true;trustServerCertificate=true"/>
+                <property name="username" value="forJAVA"/>
+                <property name="password" value="1234"/>
+            </dataSource>
+        </environment>
+    </environments>
+    <mappers>
+
+        <mapper resource="com/machine/platform1/mapper/AdminloginMapper.xml"/>
+        <mapper resource="com/machine/platform1/mapper/MachineinfoMapper.xml"/>
+        <mapper resource="com/machine/platform1/mapper/UserinfoMapper.xml"/>
+        <mapper resource="com/machine/platform1/mapper/WorkinfoMapper.xml"/>
+        <mapper resource="com/machine/platform1/mapper/OrderformMapper.xml"/>
+    </mappers>
+</configuration>

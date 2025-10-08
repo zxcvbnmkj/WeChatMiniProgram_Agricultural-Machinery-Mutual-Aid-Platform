@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "topBar":"../../components/topBar/topBar",
+    "submitBar":"../../components/submitBar/submitBar"
+  }
+}

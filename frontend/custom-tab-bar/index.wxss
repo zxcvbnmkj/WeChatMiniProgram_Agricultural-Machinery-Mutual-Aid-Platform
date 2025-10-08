@@ -1,0 +1,10 @@
+van-tabbar{
+  display: flex;
+  --tabbar-background-color:#E4DEF9;
+}
+.van-tabbar-item{
+  --tabbar-item-margin-bottom:0rpx;
+}
+.tabberText{
+  font-size: 28rpx;
+}

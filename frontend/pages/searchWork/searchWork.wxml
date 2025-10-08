@@ -1,0 +1,29 @@
+<topBar navigatorBarTilie="找农活" url="/pages/searchTwo/searchTwo"></topBar>
+<submitBar></submitBar>
+<view wx:for="{{Wlist}}" wx:key="id" class="CWorkItem">
+  <view class="workSUBer">
+    <image class="userPhoto" src="{{item.avatarUrl}}"/>
+    <view class="userNickName">
+      <text>{{item.publisher}}</text>
+    </view>
+    <view class="receiveOrderButton"  data-workPublisher="{{item.publisher}}" data-machineType="{{item.workType}}" data-workTime="{{item.workTime}}"  data-workPos="{{item.workPos}}" bindtap="receiveOrder"> 
+      <text>接单</text>
+      </view>
+  </view>
+
+  <view class="CtextView">
+    <view class="workType">
+      <text>需要：{{item.workType}}</text>
+    </view>
+    <text>作业时间：{{item.workTime}}</text>
+    <text>作业地址:{{item.workPos}}</text>
+    <text>作业描述：{{item.workDescribe}}</text>
+    
+    <text>用机者电话：{{item.phone}}</text>
+  </view>
+</view>
+<view style="width: 100%;height: calc(100rpx + env(safe-area-inset-bottom) / 2);"></view>
+
+
+
+

@@ -1,0 +1,14 @@
+<van-popup class="submitTotal"
+  show="{{ submitShow }}"
+  position="bottom"
+  custom-style="height: 35%;"
+  bind:close="onClose"
+  round>
+  <view class="submitBox" > 
+      <navigator wx:for="{{submitPhoto}}" url="{{item.path}}">
+        <image src="{{item.photoPath}}"/>
+        <text>{{item.name}}</text>
+      </navigator>
+  </view> 
+</van-popup>
+

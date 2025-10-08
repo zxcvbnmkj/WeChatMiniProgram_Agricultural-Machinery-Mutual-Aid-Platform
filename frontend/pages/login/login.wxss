@@ -1,0 +1,19 @@
+.login>image{
+  width: 750rpx;
+}
+.loginButton{
+  width: 550rpx;
+  height: 90rpx;
+  border-radius:45rpx;
+  position: fixed;
+  top: 72%;
+  left: 13%;
+  color: #fff;
+  border: solid #fff 3rpx;
+  text-align: center;
+  line-height: 90rpx;
+}
+.loginButton>text{
+  font-size: 40rpx;
+  font-family: "宋体";
+}

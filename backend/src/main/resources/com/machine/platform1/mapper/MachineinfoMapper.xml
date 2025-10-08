@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.machine.platform1.mapper.MachineinfoMapper">
+  <resultMap id="BaseResultMap" type="com.machine.platform1.entity.Machineinfo">
+    <result column="owner" jdbcType="NCHAR" property="owner" />
+    <result column="type" jdbcType="NCHAR" property="type" />
+    <result column="series" jdbcType="NCHAR" property="series" />
+    <result column="price" jdbcType="CHAR" property="price" />
+    <result column="mileageFee" jdbcType="NCHAR" property="mileageFee" />
+    <result column="notes" jdbcType="NCHAR" property="notes" />
+<!--    <result column="titile" jdbcType="NCHAR" property="titile" />-->
+    <result column="scope" jdbcType="NCHAR" property="scope" />
+  </resultMap>
+  <insert id="insert" parameterType="com.machine.platform1.entity.Machineinfo">
+    insert into AMplatformDB.dbo.MachineInfo (owner, type, series,
+      price, mileageFee, notes, 
+     scope)
+    values (#{owner,jdbcType=NCHAR}, #{type,jdbcType=NCHAR}, #{series,jdbcType=NCHAR}, 
+      #{price,jdbcType=CHAR}, #{mileageFee,jdbcType=NCHAR}, #{notes,jdbcType=NCHAR}, 
+       #{scope,jdbcType=NCHAR})
+  </insert>
+  <insert id="insertSelective" parameterType="com.machine.platform1.entity.Machineinfo">
+    insert into MachineInfo
+    <trim prefix="(" suffix=")" suffixOverrides=",">
+      <if test="owner != null">
+        owner,
+      </if>
+      <if test="type != null">
+        type,
+      </if>
+      <if test="series != null">
+        series,
+      </if>
+      <if test="price != null">
+        price,
+      </if>
+      <if test="mileageFee != null">
+        mileageFee,
+      </if>
+      <if test="notes != null">
+        notes,
+      </if>
+      <if test="titile != null">
+        titile,
+      </if>
+      <if test="scope != null">
+        scope,
+      </if>
+    </trim>
+    <trim prefix="values (" suffix=")" suffixOverrides=",">
+      <if test="owner != null">
+        #{owner,jdbcType=NCHAR},
+      </if>
+      <if test="type != null">
+        #{type,jdbcType=NCHAR},
+      </if>
+      <if test="series != null">
+        #{series,jdbcType=NCHAR},
+      </if>
+      <if test="price != null">
+        #{price,jdbcType=CHAR},
+      </if>
+      <if test="mileageFee != null">
+        #{mileageFee,jdbcType=NCHAR},
+      </if>
+      <if test="notes != null">
+        #{notes,jdbcType=NCHAR},
+      </if>
+      <if test="titile != null">
+        #{titile,jdbcType=NCHAR},
+      </if>
+      <if test="scope != null">
+        #{scope,jdbcType=NCHAR},
+      </if>
+    </trim>
+  </insert>
+
+  <select id="findAll" resultType="com.machine.platform1.entity.Machineinfo" >
+    select * from  AMplatformDB.dbo.MachineInfo
+  </select>
+
+  <select id="findByPage" resultType="com.machine.platform1.entity.Machineinfo" parameterType="Integer">
+    select * from AMplatformDB.dbo.MachineInfo order by titile
+    offset ((#{pageNum}-1)*#{pageSize}) rows
+    fetch next #{pageSize} rows only
+  </select>
+
+  <select id="search" resultType="com.machine.platform1.entity.Machineinfo" parameterType="String">
+    select * from AMplatformDB.dbo.MachineInfo where owner like #{userInput}
+    OR type like #{userInput} OR series like #{userInput}
+  </select>
+
+  <select id="mySubmitMachine" resultType="com.machine.platform1.entity.Machineinfo" parameterType="String">
+    select * from AMplatformDB.dbo.MachineInfo where owner = #{userName}
+  </select>
+</mapper>

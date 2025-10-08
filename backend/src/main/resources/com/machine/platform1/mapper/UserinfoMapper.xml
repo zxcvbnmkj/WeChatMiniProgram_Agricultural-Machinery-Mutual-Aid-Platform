@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.machine.platform1.mapper.UserinfoMapper">
+  <resultMap id="BaseResultMap" type="com.machine.platform1.entity.Userinfo">
+    <id column="id" jdbcType="INTEGER" property="id" />
+    <result column="nickName" jdbcType="NCHAR" property="nickName" />
+    <result column="avatarUrl" jdbcType="NCHAR" property="avatarUrl" />
+    <result column="phone" jdbcType="NCHAR" property="phone" />
+    <result column="pos" jdbcType="NCHAR" property="pos" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    id, nickName, avatarUrl, phone, pos
+  </sql>
+  <select id="selectByPrimaryKey" parameterType="java.lang.Integer" resultMap="BaseResultMap">
+    select 
+    <include refid="Base_Column_List" />
+    from UserInfo
+    where id = #{id,jdbcType=INTEGER}
+  </select>
+  <delete id="deleteByPrimaryKey" parameterType="java.lang.Integer">
+    delete from UserInfo
+    where id = #{id,jdbcType=INTEGER}
+  </delete>
+
+
+  <insert id="insert" parameterType="com.machine.platform1.entity.Userinfo">
+    insert into AMplatformDB.dbo.UserInfo (nickName, avatarUrl, phone, pos)
+    values (#{nickName,jdbcType=NCHAR}, #{avatarUrl,jdbcType=NCHAR},
+      #{phone,jdbcType=NCHAR}, #{pos,jdbcType=NCHAR})
+  </insert>
+
+
+  <insert id="insertSelective" parameterType="com.machine.platform1.entity.Userinfo">
+    insert into AMplatformDB.dbo.UserInfo
+    <trim prefix="(" suffix=")" suffixOverrides=",">
+      <if test="nickName != null">
+        nickName,
+      </if>
+      <if test="avatarUrl != null">
+        avatarUrl,
+      </if>
+      <if test="phone != null">
+        phone,
+      </if>
+      <if test="pos != null">
+        pos,
+      </if>
+    </trim>
+    <trim prefix="values (" suffix=")" suffixOverrides=",">
+      <if test="nickName != null">
+        #{nickName,jdbcType=NCHAR},
+      </if>
+      <if test="avatarUrl != null">
+        #{avatarUrl,jdbcType=NCHAR},
+      </if>
+      <if test="phone != null">
+        #{phone,jdbcType=NCHAR},
+      </if>
+      <if test="pos != null">
+        #{pos,jdbcType=NCHAR},
+      </if>
+    </trim>
+  </insert>
+
+
+  <update id="updateByNameKeySelective" parameterType="com.machine.platform1.entity.Userinfo">
+    update AMplatformDB.dbo.UserInfo
+    <set>
+      <if test="phone != null">
+        phone = #{phone,jdbcType=NCHAR},
+      </if>
+      <if test="pos != null">
+        pos = #{pos,jdbcType=NCHAR},
+      </if>
+    </set>
+    where nickName = #{nickName,jdbcType=NCHAR}
+  </update>
+
+
+
+  <select id="findByNickname" resultType="com.machine.platform1.entity.Userinfo">
+    select * from AMplatformDB.dbo.UserInfo where nickName=#{nickName};
+  </select>
+
+
+
+</mapper>

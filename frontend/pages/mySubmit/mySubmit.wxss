@@ -1,0 +1,40 @@
+.TBtotal{
+  width: 750rpx;
+  height: 150rpx;
+  background-color: #E4DEF9;
+  position: relative;
+}
+.arrow{ 
+  width: 10px; 
+  height: 10px;
+   border-top: 4rpx solid black; 
+   border-right: 4rpx solid black;
+   transform: rotate(-135deg); 
+   align-self:center;
+   margin-left: 10rpx;
+   margin-right: auto;
+   position: absolute;   
+   left: 14rpx;  
+   top :72rpx;
+}
+
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 52rpx;
+}
+.TBtext>text{
+  font-size: 48rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif
+}
+.ItemBar{
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-bottom: solid 2rpx rgba(128, 128, 128, 0.164);
+  margin-bottom: 10rpx;
+}
+.theme{
+  font-size: 32rpx;
+  font-weight: bold;
+}

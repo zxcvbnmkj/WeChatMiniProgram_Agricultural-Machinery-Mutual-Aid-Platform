@@ -1,0 +1,55 @@
+<!--http://localhost:6001/page/login.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>登录页面</title>
+</head>
+<body>
+<div id="app">
+    <form role="form">
+        <input type=”text”  placeholder="请输入用户名" v-model="user.adminName">
+        <br>
+        <input type=”password”  placeholder="请输入密码" v-model="user.adminPassword">
+        <button @click="tryLogin" type="button">按钮</button>
+    </form>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+<script src=https://unpkg.com/axios/dist/axios.min.js></script>
+<script>
+    var app=new Vue({
+        el:"#app",
+        data:{
+            user:{
+                adminName:"",
+                adminPassword:""
+            }
+        },
+        methods:{
+            tryLogin:function () {
+                var that=this
+                // 点击按钮之后，页面会向后端的/login下的类发起请求，/login作用则相当于servlet
+                axios.post("/login",that.user).then(
+                    console.log(that.user),
+                    res=>{
+                        if(res.data.code=='0'){
+                            location.href="index.html"
+                            console.log(res);
+                        }
+                        else{
+                            //后端发生异常，就会向前端返回一个Result类。类中的成员变量全被放在data里面
+                            //作为data的对象。所以前端使用msg时不用加.Result.
+                            alert(res.data.msg);
+                            console.log(res);
+                        }
+                    },
+                    function (err) {
+                        console.log(err)
+                    }
+                )
+            }
+        }
+    })
+</script>
+</body>
+</html>

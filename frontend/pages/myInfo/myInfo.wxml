@@ -1,0 +1,28 @@
+<view class="TBtotal"> 
+  <view class="arrow" bindtap="goBack"></view>
+   <view class="TBtext"> 
+    <text>我的资料</text>
+   </view>
+</view>
+
+<form bindsubmit="formsub">
+  <view>
+<view class="submitItem">
+  <view>
+  <text>电话号码:</text>
+</view >
+  <view class="phoneInput">
+    <input placeholder="输入框" type="text" name="inputPhone"/>
+  </view>
+</view>
+<view class="submitItem">
+  <view >
+    <text>地理位置:</text>
+  </view>
+  <view class="input" >
+    <input placeholder="输入框" name="inputPos" type="text"/>
+  </view>
+</view>
+<button form-type="submit" type="primary">完成</button>
+  </view>
+</form>

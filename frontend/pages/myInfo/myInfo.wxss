@@ -1,0 +1,46 @@
+.input{
+  background-color: #fff;
+  border: solid 2rpx rgba(32, 24, 24, 0.856);
+  height: 100rpx;
+  min-height: 100rpx;
+}
+.placeholder-style{
+  font-size: 40rpx;
+}
+.TBtotal{
+  width: 750rpx;
+  height: 164rpx;
+  background-color: #E4DEF9;
+  position: relative;
+}
+.arrow{ 
+  width: 10px; 
+  height: 10px;
+   border-top: 4rpx solid black; 
+   border-right: 4rpx solid black;
+   transform: rotate(-135deg); 
+   align-self:center;
+   margin-left: 10rpx;
+   margin-right: auto;
+   position: absolute;   
+   left: 14rpx;  
+   top :72rpx;
+}
+
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 52rpx;
+}
+.TBtext>text{
+  font-size: 48rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif
+}
+
+.submitItem text{
+  font-size: 40rpx;
+}
+.phoneInput{
+  background-color: #fff;
+  border: solid 2rpx rgba(32, 24, 24, 0.856);
+}

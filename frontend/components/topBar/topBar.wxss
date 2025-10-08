@@ -1,0 +1,26 @@
+.TBtotal{
+  width: 750rpx;
+  height: 164rpx;
+  background-color: #E4DEF9;
+}
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 15rpx;
+  padding-bottom: 28rpx;
+}
+.TBtext>text{
+  font-size: 40rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif
+}
+.TBtotal>navigator{
+  width: 75%;
+  height: 50rpx;
+  background-color: #fff;
+  border: gray 4rpx solid;
+  margin-top: 25rpx;
+  margin: 0 auto;
+  border-radius:25px;
+  text-indent:10rpx;
+  line-height:50rpx;
+}

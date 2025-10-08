@@ -1,0 +1,33 @@
+<view class="TBtotal">
+  <view class="arrow" bindtap="goBack"></view> 
+   <view class="TBtext"> 
+    <text>农活信息</text>
+   </view>
+</view>
+
+
+
+
+<form bindsubmit="formsub">
+  <view class="levelOne">
+ <view wx:for="{{submitList}}">
+    <view class="submitItem">
+      <view>
+      <text>{{item.title}} :</text>
+    </view >
+    <view  class="input"  >
+    <!-- 为什么不能直接value="" -->
+      <input placeholder="输入框" type="text" name="{{item.inputName}}"
+      placeholder-class="placeholder-style" value="{{initValue}}"/>
+    </view>
+    </view>
+ </view>
+
+
+ 
+
+ 
+
+<button form-type="submit" type="primary">完成</button>
+</view>  
+</form>

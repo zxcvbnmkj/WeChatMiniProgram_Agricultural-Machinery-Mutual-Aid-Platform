@@ -1,0 +1,89 @@
+.TBtotal{
+  width: 750rpx;
+  height: 170rpx;
+  background-color: #E4DEF9;
+}
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 68rpx;
+}
+.TBtext>text{
+  font-size: 48rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif;
+}
+
+.massageImage{
+  height: 150rpx;
+  width: 160rpx;
+  margin:20rpx;
+  border-radius:16rpx;
+}
+.massageItem{
+  display: flex;
+  border-bottom: solid 1rpx rgba(17, 11, 11, 0.466);
+  border-top: solid 1rpx rgba(17, 11, 11, 0.466);
+  background-color: #fff;
+}
+.massageItemTotal{
+  border-bottom: solid 1rpx rgba(17, 11, 11, 0.466);
+  background-color: #fff;
+}
+.messageText{
+  display: flex;
+  flex-direction: column;
+}
+.theme{
+  font-size: 42rpx;
+  font-weight: bold;
+  font-family:'宋体', '华文中宋', Arial, sans-serif;
+  margin-top:11rpx;
+}
+.content{
+  /* margin-top:5rpx; */
+  font-size: 30rpx;
+}
+
+.yes{
+  margin-right: 66rpx;
+  margin-top: 10rpx;
+}
+.cornfirmImage{
+  height: 220rpx;
+  width: 210rpx;
+  margin-left:15rpx;
+  margin-right:20rpx;
+  margin-top: 35rpx;
+  border-radius:16rpx;
+}
+.completedORnot{
+  height: 210rpx;
+  width: 210rpx;
+  margin-left:15rpx;
+  margin-right:20rpx;
+  margin-top: 28rpx;
+  margin-bottom:22rpx;
+  border-radius:16rpx;
+}
+.choose{
+  border-top: dashed 1rpx  rgba(17, 11, 11, 0.466);
+  display: flex;
+  flex-direction: column;
+}
+.choose text{
+  text-align:center;
+  font-size: 37rpx;
+}
+.completedButton{
+  margin-left: 55rpx;
+  margin-right: 100rpx;
+
+  display: inline;
+  margin-bottom: 10rpx;
+  margin-top: 10rpx;
+}
+.NOTcompletedButton{
+  display: inline;
+  margin-bottom: 10rpx;
+  margin-top: 10rpx;
+}

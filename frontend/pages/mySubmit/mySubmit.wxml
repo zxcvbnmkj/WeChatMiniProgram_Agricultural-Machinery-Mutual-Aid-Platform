@@ -1,0 +1,39 @@
+<view class="TBtotal"> 
+  <view class="arrow" bindtap="goBack"></view>
+   <view class="TBtext"> 
+    <text>{{jumpPara.title}}</text>
+   </view>
+</view>
+<view>
+  <view wx:if="{{jumpPara.title=='我发布的农活'}}">
+    <view wx:for="{{List}}" class="ItemBar">
+    <text class="theme">类型:{{item.workType}}</text>
+    <text>作业时间:{{item.workTime}}</text>
+    <text>作业地址:{{item.workPos}}</text>
+    <text>详细描述:{{item.workDescribe}}</text>
+  </view>
+  </view>
+
+
+  <view wx:if="{{jumpPara.title=='我发布的农机'}}">
+    <view wx:for="{{List}}" class="ItemBar">
+    <text class="theme">{{item.type}}|{{item.series}}</text>
+    <text>每亩价格: {{item.price}}</text>
+    <text>里程价格: {{item.mileageFee}}</text>
+    <text>可接受范围: {{item.scope}}</text>
+    <text>备注: {{item.notes}}</text>
+  </view>
+</view>
+
+<view wx:if="{{jumpPara.title=='我的订单'}}">
+    <view wx:for="{{List}}" class="ItemBar">
+    <text class="theme">订单编号与状态:{{item.id}}号 | {{item.status}}</text>
+    <text>机手: {{item.machineOwner}}</text>
+    <text>用机者: {{item.workPublisher}}</text> 
+    <text>农机类型: {{item.machineType}}</text>
+    <text>作业时间: {{item.workTime}}</text>
+    <text>作业地址: {{item.workPos}}</text>
+    <text>作业面积: {{item.workArea}}</text>
+  </view>
+</view>
+</view>

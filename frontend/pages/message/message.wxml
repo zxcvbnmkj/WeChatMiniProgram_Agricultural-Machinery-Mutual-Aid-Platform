@@ -1,0 +1,104 @@
+ <submitBar></submitBar>
+<view class="TBtotal" > 
+   <view class="TBtext"> 
+    <text>消息</text>
+   </view>
+</view>
+
+
+<!-- wx:if不能直接写作="true"必须要使用{{xxx}} -->
+<!-- <view  wx:if="!{{Message[0].nickName}}"> ,非可以加在这里-->
+<view  wx:if="{{showEmpty}}">
+  <van-empty description="暂无消息" />
+</view>
+
+<view wx:for="{{confirmList}}" class="massageItem">
+
+  <image class="cornfirmImage" src="../../image/待确认.png"/>
+<view class="messageText">
+<text class="theme">您有新的订单待确认！</text>
+<text class="content">订单编号为{{item.id}} | 申请者是{{item.workPublisher}}</text>
+<text class="content">作业时间：{{item.workTime}}</text>
+<text class="content">作业地址：{{item.workPos}}</text>
+<text class="content">农田面积：{{item.workArea}}</text>
+<view>
+  <button type="primary" size="mini" class="yes" bindtap="changeStatusY" data-id="{{item.id}}">接单</button> 
+ <button  size="mini" class="no" bindtap="changeStatusN" type="warn" data-id="{{item.id}}">拒接</button> 
+</view>
+
+</view>
+
+</view>
+
+
+<view wx:for="{{informWorkPublisherList}}" class="massageItemTotal">
+<view  class="massageItem">
+<!-- 图片 -->
+<view>
+<view wx:if="{{item.status=='未完成       '}}">
+    <image class="completedORnot" src="../../image/消息通知.png"/>
+</view>
+<view wx:else>
+  <image class="cornfirmImage" src="../../image/待确认.png"/>
+</view>
+</view>
+<!-- 文本 -->
+<view class="messageText">
+<view>
+<!-- status后面的空格不能少,如果只写作'未完成'会判断失败,转而全部都显示为wx:else那里 -->
+<view wx:if="{{item.status=='未完成       '}}">
+  <text class="theme" >机手"{{item.machineOwner}}"已接单!</text>
+</view>
+<view wx:else>
+  <text class="theme" >机手"{{item.machineOwner}}"拒接了订单!</text>
+</view>
+</view>
+
+<text class="content">订单编号为{{item.id}} | 状态是"{{item.status}}"</text>
+<text class="content">农机类型是：{{item.machineType}}</text>
+<text class="content">作业时间是：{{item.workTime}}</text>
+<text class="content">作业地址是：{{item.workPos}}</text>
+<text class="content">农田面积是：{{item.workArea}}</text>
+</view>
+<!-- 图像和文本都结束 -->
+</view>
+
+<view wx:if="{{item.status=='未完成       '}}" class="choose">
+<text class="question">机手是否准时到达约定地点并规范的完成作业?</text>
+  <view>
+    <button type="primary" size="mini"  bindtap="completed" data-id="{{item.id}}" class="completedButton">已按时按需完成</button> 
+ <button  size="mini"  bindtap="NOTcompleted" type="warn" data-id="{{item.id}}" class="NOTcompletedButton">未按时按需完成</button> 
+  </view>
+</view>
+</view>
+
+
+
+
+<view class="massageItem" wx:for="{{Message}}">
+
+  <image class="massageImage" src="../../image/消息提醒.jpg"></image>
+
+
+  <view class="messageText" wx:if="{{item.flag}}">
+  <text class="theme">预定成功提醒</text>
+  <text class="content">您的预约信息已发出，等待机手确认中！</text>
+  <text class="content">已发往：{{item.nickName}}</text>
+  <text class="content">订单编号为:{{item.id}}|当前为“待确认”状态</text>
+
+</view>
+
+
+
+<view class="messageText"  wx:else>
+<text class="theme">接单成功提醒</text>
+<text class="content">您接单成功，订单正式生成！</text>
+<text class="content">成功接取“{{item.nickName}}”的订单</text>
+<text class="content">订单编号为:{{item.id}}|当前为“未完成”状态</text>
+</view>
+</view>
+<!-- 防止自定义tabbar遮挡底部 -->
+<view style="width: 100%;height: calc(100rpx + env(safe-area-inset-bottom) / 2);"></view>
+
+
+

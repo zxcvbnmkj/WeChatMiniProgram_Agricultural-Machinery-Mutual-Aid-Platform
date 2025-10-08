@@ -1,0 +1,66 @@
+<topBar navigatorBarTilie="找农机" url="/pages/search/search"></topBar>
+<submitBar></submitBar>
+
+
+<van-overlay show="{{ show }}">
+<view class="wrapper">
+  <view class="block"> 
+
+
+  
+    <form bindsubmit="formsub">
+ <view wx:for="{{submitList}}">
+    <view class="submitItem">
+      <view>
+      <text>{{item.title}} :</text>
+    </view >
+    <view  class="input"  >
+      <input placeholder="输入框" type="text" name="{{item.inputName}}"
+      placeholder-class="placeholder-style"/>
+    </view>
+    </view>
+ </view>
+<view class="button">
+ <button form-type="submit" type="primary" size="mini" class="yes">确定</button> 
+ <button  size="mini" class="no" bindtap="onClickHide">取消</button> 
+</view>
+</form>
+  </view>
+  </view>
+
+
+</van-overlay>
+
+
+<view wx:for="{{Mlist}}" wx:key="id" class="CMachineItem">
+  <view class="MachineOwner">
+    <image class="userPhoto" src="{{item.avatarUrl}}"/>
+    <view class="ownerNickName">
+      <text>{{item.owner}}</text>
+    </view>
+
+     <!-- 这样写可以直接传整个item到JS页面 -->
+    <!-- data-item="{{item}}"  -->
+
+
+    <view class="bookMachineButton"  data-owner="{{item.owner}}" data-type="{{item.type}}" bindtap="bookMachine"> 
+      <text>预定</text>
+      </view>
+  </view>
+ 
+  <view class="CtextView">
+    <view class="machineName">
+      <text>{{item.type}}|{{item.series}}</text>
+    </view>
+    <text>每亩价格：{{item.price}}元</text>
+    <text>路费：{{item.mileageFee}}</text>
+    <text>服务范围：{{item.scope}}</text>
+    <text>备注：{{item.notes}}</text>
+
+    <text>机手电话：{{item.phone}}</text>
+    <text>机手位置：{{item.pos}}</text>
+    
+  </view>
+</view>
+<view style="width: 100%;height: calc(100rpx + env(safe-area-inset-bottom) / 2);"></view>
+

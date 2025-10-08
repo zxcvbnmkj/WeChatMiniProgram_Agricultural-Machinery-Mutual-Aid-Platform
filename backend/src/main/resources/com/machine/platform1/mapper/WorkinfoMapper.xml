@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.machine.platform1.mapper.WorkinfoMapper">
+  <resultMap id="BaseResultMap" type="com.machine.platform1.entity.Workinfo">
+<!--    <id column="id" jdbcType="INTEGER" property="id" />-->
+    <result column="publisher" jdbcType="NCHAR" property="publisher" />
+    <result column="workType" jdbcType="NCHAR" property="workType" />
+    <result column="workDescribe" jdbcType="NCHAR" property="workDescribe" />
+    <result column="workPos" jdbcType="NCHAR" property="workPos" />
+    <result column="workTime" jdbcType="NCHAR" property="workTime" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    publisher, workType, workDescribe, workPos, workTime
+  </sql>
+
+
+<!--  <insert id="insert" parameterType="com.machine.platform1.entity.Workinfo">-->
+<!--    insert into WorkInfo (id, publisher, workType, -->
+<!--      workDescribe, workPos, workTime-->
+<!--      )-->
+<!--    values (#{id,jdbcType=INTEGER}, #{publisher,jdbcType=NCHAR}, #{workType,jdbcType=NCHAR}, -->
+<!--      #{workDescribe,jdbcType=NCHAR}, #{workPos,jdbcType=NCHAR}, #{workTime,jdbcType=NCHAR}-->
+<!--      )-->
+<!--  </insert>-->
+  
+
+  <insert id="insert" parameterType="com.machine.platform1.entity.Workinfo">
+    insert into AMplatformDB.dbo.WorkInfo (publisher, workType,
+      workDescribe, workPos, workTime)
+    values (#{publisher,jdbcType=NCHAR}, #{workType,jdbcType=NCHAR},
+      #{workDescribe,jdbcType=NCHAR}, #{workPos,jdbcType=NCHAR}, #{workTime,jdbcType=NCHAR})
+  </insert>
+
+
+  <insert id="insertSelective" parameterType="com.machine.platform1.entity.Workinfo">
+    insert into WorkInfo
+    <trim prefix="(" suffix=")" suffixOverrides=",">
+      <if test="id != null">
+        id,
+      </if>
+      <if test="publisher != null">
+        publisher,
+      </if>
+      <if test="workType != null">
+        workType,
+      </if>
+      <if test="workDescribe != null">
+        workDescribe,
+      </if>
+      <if test="workPos != null">
+        workPos,
+      </if>
+      <if test="workTime != null">
+        workTime,
+      </if>
+    </trim>
+    <trim prefix="values (" suffix=")" suffixOverrides=",">
+      <if test="id != null">
+        #{id,jdbcType=INTEGER},
+      </if>
+      <if test="publisher != null">
+        #{publisher,jdbcType=NCHAR},
+      </if>
+      <if test="workType != null">
+        #{workType,jdbcType=NCHAR},
+      </if>
+      <if test="workDescribe != null">
+        #{workDescribe,jdbcType=NCHAR},
+      </if>
+      <if test="workPos != null">
+        #{workPos,jdbcType=NCHAR},
+      </if>
+      <if test="workTime != null">
+        #{workTime,jdbcType=NCHAR},
+      </if>
+    </trim>
+  </insert>
+  <update id="updateByPrimaryKeySelective" parameterType="com.machine.platform1.entity.Workinfo">
+    update WorkInfo
+    <set>
+      <if test="publisher != null">
+        publisher = #{publisher,jdbcType=NCHAR},
+      </if>
+      <if test="workType != null">
+        workType = #{workType,jdbcType=NCHAR},
+      </if>
+      <if test="workDescribe != null">
+        workDescribe = #{workDescribe,jdbcType=NCHAR},
+      </if>
+      <if test="workPos != null">
+        workPos = #{workPos,jdbcType=NCHAR},
+      </if>
+      <if test="workTime != null">
+        workTime = #{workTime,jdbcType=NCHAR},
+      </if>
+    </set>
+    where id = #{id,jdbcType=INTEGER}
+  </update>
+  <update id="updateByPrimaryKey" parameterType="com.machine.platform1.entity.Workinfo">
+    update WorkInfo
+    set publisher = #{publisher,jdbcType=NCHAR},
+      workType = #{workType,jdbcType=NCHAR},
+      workDescribe = #{workDescribe,jdbcType=NCHAR},
+      workPos = #{workPos,jdbcType=NCHAR},
+      workTime = #{workTime,jdbcType=NCHAR}
+    where id = #{id,jdbcType=INTEGER}
+  </update>
+
+  <select id="findByPage" resultType="com.machine.platform1.entity.Workinfo" parameterType="Integer">
+    select * from AMplatformDB.dbo.WorkInfo order by id
+
+offset ((#{pageNum}-1)*#{pageSize}) rows
+fetch next #{pageSize} rows only
+  </select>
+
+  <select id="search" resultType="com.machine.platform1.entity.Workinfo" parameterType="String">
+    select * from AMplatformDB.dbo.WorkInfo where publisher like #{userInput}
+    OR workType like #{userInput} OR workPos like #{userInput}
+  </select>
+
+  <select id="mySubmitWork" resultType="com.machine.platform1.entity.Workinfo" parameterType="String">
+    select * from AMplatformDB.dbo.WorkInfo where publisher = #{userName}
+  </select>
+
+  <select id="ListSum" resultType="INTEGER">
+    select count(id) from AMplatformDB.dbo.WorkInfo
+  </select>
+</mapper>

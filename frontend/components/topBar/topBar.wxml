@@ -1,0 +1,8 @@
+<view class="TBtotal" style="padding-top: {{paddingTopNum}}px"> 
+   <view class="TBtext"> 
+    <text>{{navigatorBarTilie}}</text>
+   </view>
+   <navigator url="{{url}}">
+     <text>搜索</text>
+   </navigator>
+</view>

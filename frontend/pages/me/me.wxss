@@ -1,0 +1,159 @@
+.bg>image{
+  width: 750rpx;
+  height: 500rpx;
+}
+.meNOlogin{
+  position: relative;
+}
+.headPicture{
+  position: absolute;
+  top: 375rpx;
+  left: 289rpx;
+  z-index: 1;
+}
+.headPicture>image{
+      width: 180rpx;
+      height: 180rpx;
+      border-radius:50%;
+}
+.contain{
+  width: 750rpx;
+  background-color: #fff;
+  border-radius:35rpx;
+  position: relative;
+  bottom: 40rpx;
+  /* 解决坍塌现象 */
+  overflow:hidden;
+}
+.loginText{
+  text-align: center;
+  margin-top: 108rpx;
+  margin-bottom: 45rpx;
+}
+.loginText>text{
+  font-size: 44rpx;
+  font: sans-serif;
+  font-family: "仿宋";
+}
+.BarsItem{
+  padding: 28rpx;
+  border-top: solid 4rpx rgb(247, 247, 247);
+  display: flex;
+}
+.BarsItem>text{
+  font-size: 36rpx;
+  /* margin-right: 380rpx; */
+  font-family: "宋体";
+}
+.arrow{ 
+  width: 10px; 
+  height: 10px;
+   border-top: 1px solid rgb(131, 128, 128); 
+   border-right: 1px solid rgb(131, 128, 128); 
+   transform: rotate(45deg); 
+   align-self:center;
+   margin-right: 10rpx;
+   margin-left: auto;
+}
+.topBG{
+  width: 750rpx;
+  height: 400rpx;
+  
+}
+.fade{
+  width: 750rpx;
+  height: 80rpx;
+  position: relative;
+  bottom: 8rpx; 
+  -webkit-filter: blur(6px); 
+    filter: blur(6px);
+}
+.totalBox{
+  width: 720rpx;
+  margin: 0 auto;
+}
+.fatherBox{
+  display: flex;
+  justify-content:space-between;
+}
+.box{
+  width: 49%;
+  height:200rpx ;
+  border-radius:20rpx;
+  position: relative;
+  bottom: 95rpx; 
+  /* 解决坍塌现象*/
+  overflow:hidden;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+}
+.box>image{
+  width: 180rpx;
+  height: 150rpx;
+}
+.box>text{
+  font-size: 36rpx;
+  font-family: "宋体";
+}
+.middleBox{
+  width: 100%;
+  height: 230rpx;
+  background-color: #fff;
+  border-radius:20rpx;
+  position: relative;
+  bottom: 70rpx; 
+  display: flex;
+  justify-content:space-around;
+  align-content:space-around;
+}
+.middleBox image{
+  width: 120rpx;
+  height: 100rpx;
+}
+.middleBox>navigator{
+  display: flex;
+  flex-direction: column;
+  align-content:space-around;
+  justify-content:center;
+}
+/* .middleBox{
+  display: flex;
+  justify-content:space-around;
+  align-content:space-around;
+  
+} */
+.middleBox text{
+  padding-top: 20rpx;
+  font-size: 36rpx;
+  font-family: "仿宋";
+}
+.lastBox{
+  width: 100%;
+  background-color: #fff;
+  position: relative;
+  bottom: 45rpx; 
+  border-radius:20rpx;
+  overflow:auto;
+  height: 300rpx;
+}
+.meLogin{
+  position: relative;
+}
+.userPhoto{
+  width: 150rpx;
+  height: 150rpx;
+  position: absolute;
+  border-radius:50%;
+  z-index: 1;
+  top: 100rpx;
+  left: 50rpx;
+}
+.userName{
+  font-size: 70rpx;
+  position: absolute;
+  z-index: 1;
+  top: 137rpx;
+  left: 245rpx;
+}

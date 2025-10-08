@@ -1,0 +1,110 @@
+.TBtotal{
+  width: 750rpx;
+  height: 200rpx;
+  background-color: #E4DEF9;
+  position: relative;
+}
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 55rpx;
+  padding-bottom: 20rpx;
+}
+.TBtext>text{
+  font-size: 44rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif
+}
+.search{
+  width: 75%;
+  height: 50rpx;
+  background-color: #fff;
+  border: gray 4rpx solid;
+  margin-top: 25rpx;
+  margin: 0 auto;
+  border-radius:25px;
+  text-indent:10rpx;
+  line-height:50rpx;
+}
+
+
+.CWorkItem{
+  background-color: #fff;
+  width: 750rpx;
+  border-radius:45rpx;
+  margin-bottom: 15rpx;
+}
+.workSUBer{
+  width: 750rpx;
+  height: 103rpx;
+  display: flex;
+  border-bottom: solid 2rpx rgba(128, 128, 128, 0.164);
+}
+.workSUBer image{
+  width: 100rpx;
+  height: 100rpx;
+  border-radius:50%;
+}
+.userNickName{
+  margin-left: 20rpx;
+}
+.workSUBer text{
+  line-height:110rpx;
+  font-size: 44rpx;
+  font-family: "等线";
+}
+.CtextView{
+  display: flex;
+  flex-direction: column;
+  margin-left:6rpx;
+  padding-bottom: 14rpx;
+}
+/* 这样会选中所有独立view下面的第一个标签。除了type/series还有机手昵称，搜索
+text:first-child{
+  font-weight: bold;
+} */
+.workType>text{
+  font-weight: bold;
+  font-size: 42rpx;
+}
+.receiveOrderButton{
+  height: 60rpx;
+  width: 140rpx;
+  /* background-color: rgb(124, 241, 124); */
+  background-color: #E4DEF9;
+  border: solid 2rpx rgba(32, 24, 24, 0.856);
+  align-self:center;
+  /* 使得按钮居右显示，无法使用justify-self，因为主轴是元素如果设置了justify-content就不能单独设置子元素排列方式了。但为什么margin有用？？ */
+  margin-left: auto;
+  margin-right: 35rpx;
+  display: flex; 
+  justify-content:center;
+}
+.receiveOrderButton text{
+  font-weight: bold;
+  line-height:60rpx;
+  font-size: 36rpx;
+}
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.block {
+  width: 250px;
+  height: 220px;
+  background-color: #fff;
+}
+.arrow{ 
+  width: 10px; 
+  height: 10px;
+   border-top: 4rpx solid black; 
+   border-right: 4rpx solid black;
+   transform: rotate(-135deg); 
+   align-self:center;
+   margin-left: 10rpx;
+   margin-right: auto;
+   position: absolute;   
+   left: 14rpx;  
+   top :72rpx;
+}

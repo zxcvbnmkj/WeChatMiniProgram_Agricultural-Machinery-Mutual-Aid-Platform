@@ -1,0 +1,17 @@
+<van-tabbar active="{{ active }}" bind:change="onChange" active-color="green">
+  <van-tabbar-item wx:for="{{list}}" wx:key="index" info="{{item.info? item.info : ''}}">
+    <image
+      slot="icon"
+      src="{{item.iconPath}}"
+      mode="aspectFit"
+      style="width: 110rpx; height: 55rpx;"
+    />
+    <image
+      slot="icon-active"
+      src="{{item.selectedIconPath}}"
+      mode="aspectFit"
+      style="width: 110rpx; height: 55rpx;"
+    />
+    <text class="tabberText">{{item.text}}</text>
+  </van-tabbar-item>
+</van-tabbar>

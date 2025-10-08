@@ -1,0 +1,23 @@
+.submitBox image{
+  height: 200rpx;
+  width: 210rpx;
+}
+.submitBox{
+  display: flex;
+  justify-content:space-around;
+  /* align-content:space-around; */
+  margin-top: 6%;
+}
+.submitBox navigator{
+  display: flex;
+  flex-direction:column;
+  align-items:center;
+ 
+}
+.submitBox text{
+  font-size: 40rpx;
+  margin-top: 8%;
+}
+/* .submitTotal{
+  height: 35%;
+} */

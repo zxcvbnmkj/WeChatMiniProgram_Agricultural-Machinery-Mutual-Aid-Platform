@@ -1,0 +1,55 @@
+.about{
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  background-color: #fff;
+  width: 600rpx;
+  margin-top: 80rpx;
+  /* border: solid 1rpx rgba(17, 11, 11, 0.466); */
+  padding-left: 20rpx;
+  padding-right: 20rpx;
+  padding-bottom: 20rpx;
+}
+.theme{
+  font-weight:bold;
+  font-size: 40rpx;
+  text-align:center;
+  padding-top:20rpx ;
+  padding-bottom:20rpx ;
+}
+.contents{
+  font-size: 33rpx;
+  margin-bottom: 15rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif;
+}
+
+
+.TBtotal{
+  width: 750rpx;
+  height: 130rpx;
+  background-color: #E4DEF9;
+  position: relative;
+}
+.arrow{ 
+  width: 10px; 
+  height: 10px;
+   border-top: 4rpx solid black; 
+   border-right: 4rpx solid black;
+   transform: rotate(-135deg); 
+   align-self:center;
+   margin-left: 10rpx;
+   margin-right: auto;
+   position: absolute;   
+   left: 14rpx;  
+   top :72rpx;
+}
+
+.TBtext{
+  width: 750rpx;
+  text-align:center;
+  padding-top: 55rpx;
+}
+.TBtext>text{
+  font-size: 40rpx;
+  font-family:'宋体', '华文中宋', Arial, sans-serif;
+}

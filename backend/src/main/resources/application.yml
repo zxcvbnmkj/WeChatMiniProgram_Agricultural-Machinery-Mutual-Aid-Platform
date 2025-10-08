@@ -1,0 +1,66 @@
+#设置端口
+server:
+  port: 6001
+
+spring:
+  datasource:
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    url: jdbc:sqlserver://localhost;encrypt=true;trustServerCertificate=true
+    username: forJAVA
+    password: 1234
+    druid:
+      driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+      url: jdbc:sqlserver://localhost;encrypt=true;trustServerCertificate=true
+      username: forJAVA
+      password: 1234
+#      initial-size: 2
+#      max-active: 4
+#      min-idle: 2
+#      max-wait: 60000
+#      test-while-idle: true
+#      test-on-borrow: false
+#      test-on-return: false
+
+    hikari:
+      max-lifetime: 1000000
+
+
+
+  main:
+      allow-circular-references: true
+  thymeleaf:
+    cache: false
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+#日志
+logging:
+   file:
+      path: log
+      name: log/my.log
+
+#分页查询助手
+#pagehelper:
+#  helper-dialect:sqlserver2012
+#  reasonable:true
+#  support-methods-agument:true
+#  params:count=countSql
+#  helperDialect:sqlserver2012
+#  useSqlserver2012=true
+
+
+#生成的项目的位置
+#mybatis:
+#    #mapper-locations: com.machine.platform1.mapper.*.xml
+#    mapper-locations: classpath:com/machine/platform1/mapper/*.xml
+#    type-aliases-package: com.machine.platform1.entity
+pagehelper:
+  dialect: sqlserver2012
+  reasonable: true
+  support-methods-arguments: true
+  params: count=countSql
+  useSqlserver2012: true
+

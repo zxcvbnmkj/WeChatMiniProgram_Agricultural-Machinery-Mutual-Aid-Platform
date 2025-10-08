@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.machine.platform1.mapper.OrderformMapper">
+  <resultMap id="BaseResultMap" type="com.machine.platform1.entity.Orderform">
+    <id column="id" jdbcType="INTEGER" property="id" />
+    <result column="machineOwner" jdbcType="NCHAR" property="machineOwner" />
+    <result column="machineType" jdbcType="NCHAR" property="machineType" />
+    <result column="workPublisher" jdbcType="NCHAR" property="workPublisher" />
+    <result column="workTime" jdbcType="NCHAR" property="workTime" />
+    <result column="workPos" jdbcType="NCHAR" property="workPos" />
+    <result column="workArea" jdbcType="NCHAR" property="workArea" />
+    <result column="status" jdbcType="NCHAR" property="status" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    id, machineOwner, machineType, workPublisher, workTime, workPos, workArea, status
+  </sql>
+
+
+  <select id="selectByOwnerName" parameterType="String" resultType="com.machine.platform1.entity.Orderform">
+    select * from AMplatformDB.dbo.OrderForm
+    where  machineOwner=#{machineOwner};
+  </select>
+
+  <select id="selectByID" resultType="com.machine.platform1.entity.Orderform" parameterType="String">
+    select * from AMplatformDB.dbo.OrderForm where machineOwner=#{userInputID}
+    AND status='待确认'
+  </select>
+
+
+  <select id="informPublisher" resultType="com.machine.platform1.entity.Orderform" parameterType="String">
+    select * from AMplatformDB.dbo.OrderForm where workPublisher=#{workPublisher}
+    AND (status='未完成' OR status='机手拒接')
+  </select>
+
+<!--  <select id="IScompleted" resultType="com.machine.platform1.entity.Orderform" parameterType="String">-->
+<!--    select * from AMplatformDB.dbo.OrderForm where workPublisher=#{workPublisher}-->
+<!--    AND status='未完成' -->
+<!--  </select>-->
+
+
+  <delete id="deleteByPrimaryKey" parameterType="java.lang.Integer">
+    delete from OrderForm
+    where id = #{id,jdbcType=INTEGER}
+  </delete>
+
+
+  <insert id="insert" parameterType="com.machine.platform1.entity.Orderform">
+    insert into AMplatformDB.dbo.OrderForm (machineOwner, machineType,
+      workPublisher, workTime, workPos, 
+      workArea,status)
+    values (#{machineOwner,jdbcType=NCHAR}, #{machineType,jdbcType=NCHAR},
+      #{workPublisher,jdbcType=NCHAR}, #{workTime,jdbcType=NCHAR}, #{workPos,jdbcType=NCHAR}, 
+      #{workArea,jdbcType=NCHAR},#{status,jdbcType=NCHAR})
+  </insert>
+  <select id="getID" resultType="java.lang.Integer">
+    select max(id) from AMplatformDB.dbo.OrderForm
+  </select>
+
+
+  <insert id="insertSelective" parameterType="com.machine.platform1.entity.Orderform">
+    insert into OrderForm
+    <trim prefix="(" suffix=")" suffixOverrides=",">
+      <if test="id != null">
+        id,
+      </if>
+      <if test="machineOwner != null">
+        machineOwner,
+      </if>
+      <if test="machineType != null">
+        machineType,
+      </if>
+      <if test="workPublisher != null">
+        workPublisher,
+      </if>
+      <if test="workTime != null">
+        workTime,
+      </if>
+      <if test="workPos != null">
+        workPos,
+      </if>
+      <if test="workArea != null">
+        workArea,
+      </if>
+      <if test="status != null">
+        status,
+      </if>
+    </trim>
+    <trim prefix="values (" suffix=")" suffixOverrides=",">
+      <if test="id != null">
+        #{id,jdbcType=INTEGER},
+      </if>
+      <if test="machineOwner != null">
+        #{machineOwner,jdbcType=NCHAR},
+      </if>
+      <if test="machineType != null">
+        #{machineType,jdbcType=NCHAR},
+      </if>
+      <if test="workPublisher != null">
+        #{workPublisher,jdbcType=NCHAR},
+      </if>
+      <if test="workTime != null">
+        #{workTime,jdbcType=NCHAR},
+      </if>
+      <if test="workPos != null">
+        #{workPos,jdbcType=NCHAR},
+      </if>
+      <if test="workArea != null">
+        #{workArea,jdbcType=NCHAR},
+      </if>
+      <if test="status != null">
+        #{status,jdbcType=NCHAR},
+      </if>
+    </trim>
+  </insert>
+  <update id="updateByPrimaryKeySelective" parameterType="com.machine.platform1.entity.Orderform">
+    update OrderForm
+    <set>
+      <if test="machineOwner != null">
+        machineOwner = #{machineOwner,jdbcType=NCHAR},
+      </if>
+      <if test="machineType != null">
+        machineType = #{machineType,jdbcType=NCHAR},
+      </if>
+      <if test="workPublisher != null">
+        workPublisher = #{workPublisher,jdbcType=NCHAR},
+      </if>
+      <if test="workTime != null">
+        workTime = #{workTime,jdbcType=NCHAR},
+      </if>
+      <if test="workPos != null">
+        workPos = #{workPos,jdbcType=NCHAR},
+      </if>
+      <if test="workArea != null">
+        workArea = #{workArea,jdbcType=NCHAR},
+      </if>
+      <if test="status != null">
+        status = #{status,jdbcType=NCHAR},
+      </if>
+    </set>
+    where id = #{id,jdbcType=INTEGER}
+  </update>
+<!--参数一个string一个int-->
+<!--  其实parasType可以不写，因为接口处写了@param注解-->
+  <update id="changeStatus" >
+    update AMplatformDB.dbo.OrderForm
+    set
+      status = #{status}
+    where id = #{id}
+  </update>
+
+
+  <select id="myOrder" resultType="com.machine.platform1.entity.Orderform" parameterType="String">
+    select * from AMplatformDB.dbo.OrderForm where machineOwner = #{userName} OR workPublisher=#{userName}
+  </select>
+
+
+</mapper>

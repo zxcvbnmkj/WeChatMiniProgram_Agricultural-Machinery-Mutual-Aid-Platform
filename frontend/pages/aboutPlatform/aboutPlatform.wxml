@@ -1,0 +1,13 @@
+<view class="TBtotal" > 
+  <view class="arrow" bindtap="goBack"></view>
+   <view class="TBtext"> 
+    <text>关于</text>
+   </view>
+</view>
+<view class="about">
+  <text class="theme">关于本平台</text>
+  <text class="contents" decode="{{true}}">&nbsp;&nbsp;当前农户使用农机可能会有两方面顾虑。第一，农机的专用性比较强。以种植水稻为例，整个过程中要用到犁耕机、圆盘耙、播种机、插秧机、收割机。农户并不大可能同时拥有所有类型的机子。</text>
+  <text class="contents" decode="{{true}}">&nbsp;&nbsp;第二，农机闲置时间较长，一台插秧机一年可能只使用两次,其他时间只能闲置在家,利用率不高。</text>
+<text class="contents" decode="{{true}}">&nbsp;&nbsp;设计和开发农机小程序就是为了能够略微解决上述两个问题。它使得农户可以把自己闲置的农机挂到小程序中去租给需要的人，与此同时也可以去小程序上租自己需要的农机。在收集资料并详细研究农机互助模式的特点后，设计与开发了这个农机互助小程序。小程序前端采取的是原生的MINA框架，后台使用SpringBoot框架，数据库使用SQL Server。并且使用maven管理项目依赖，mybatis框架控制数据库，Vant组件库美化界面。
+</text>
+</view>

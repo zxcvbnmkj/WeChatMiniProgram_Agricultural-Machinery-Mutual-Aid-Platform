@@ -1,0 +1,31 @@
+<view class="TBtotal"> 
+  <view class="arrow" bindtap="goBack"></view>
+   <view class="TBtext"> 
+    <text>查找农活</text>
+   </view>
+   <input class="search" type="text" placeholder="搜索" bindconfirm="search" />
+</view>
+
+<submitBar></submitBar>
+<view wx:for="{{Wlist}}" wx:key="id" class="CWorkItem">
+  <view class="workSUBer">
+    <image class="userPhoto" src="{{item.avatarUrl}}"/>
+    <view class="userNickName">
+      <text>{{item.publisher}}</text>
+    </view>
+    <view class="receiveOrderButton"  data-workPublisher="{{item.publisher}}" data-machineType="{{item.workType}}" data-workTime="{{item.workTime}}"  data-workPos="{{item.workPos}}" bindtap="receiveOrder"> 
+      <text>接单</text>
+      </view>
+  </view>
+
+  <view class="CtextView">
+    <view class="workType">
+      <text>需要：{{item.workType}}</text>
+    </view>
+    <text>作业时间：{{item.workTime}}</text>
+    <text>作业地址:{{item.workPos}}</text>
+    <text>作业描述：{{item.workDescribe}}</text>
+    
+    <text>用机者电话：{{item.phone}}</text>
+  </view>
+</view>

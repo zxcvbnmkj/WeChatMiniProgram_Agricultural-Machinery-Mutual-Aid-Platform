@@ -1,0 +1,221 @@
+2023-04-22 00:00:19.372  WARN 7560 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:00:19.420 ERROR 7560 --- [http-nio-6001-exec-7] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:02:02.393  WARN 7560 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:02:07.019  WARN 7560 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:02:07.040 ERROR 7560 --- [http-nio-6001-exec-4] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:03:04.395  WARN 7560 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:03:17.643  WARN 7560 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:03:17.653 ERROR 7560 --- [http-nio-6001-exec-6] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:04:00.641  WARN 7560 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:04:49.769  WARN 7560 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:20:26.015  INFO 19896 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 19896 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 00:20:26.019  INFO 19896 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 00:20:27.158  INFO 19896 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 00:20:27.167  INFO 19896 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 00:20:27.167  INFO 19896 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 00:20:27.408  INFO 19896 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 00:20:27.408  INFO 19896 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1340 ms
+2023-04-22 00:20:28.116  INFO 19896 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 00:20:28.128  INFO 19896 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 2.68 seconds (JVM running for 4.228)
+2023-04-22 00:21:06.577  INFO 19896 --- [http-nio-6001-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 00:21:06.579  INFO 19896 --- [http-nio-6001-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 00:21:06.581  INFO 19896 --- [http-nio-6001-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2023-04-22 00:21:08.152  WARN 19896 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:21:54.771  WARN 19896 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:22:33.247  WARN 19896 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:22:35.504  WARN 19896 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:22:35.543  WARN 19896 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:24:20.880  INFO 17380 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 17380 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 00:24:20.883  INFO 17380 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 00:24:22.397  INFO 17380 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 00:24:22.415  INFO 17380 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 00:24:22.417  INFO 17380 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 00:24:22.584  INFO 17380 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 00:24:22.584  INFO 17380 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1663 ms
+2023-04-22 00:24:23.247  INFO 17380 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 00:24:23.275  INFO 17380 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 2.889 seconds (JVM running for 4.12)
+2023-04-22 00:24:28.154  INFO 17380 --- [http-nio-6001-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 00:24:28.155  INFO 17380 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 00:24:28.158  INFO 17380 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2023-04-22 00:24:30.028  WARN 17380 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:24:30.028  WARN 17380 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:25:21.465  INFO 16664 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 16664 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 00:25:21.467  INFO 16664 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 00:25:22.750  INFO 16664 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 00:25:22.760  INFO 16664 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 00:25:22.761  INFO 16664 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 00:25:23.054  INFO 16664 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 00:25:23.055  INFO 16664 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1548 ms
+2023-04-22 00:25:23.445  INFO 16664 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 00:25:23.455  INFO 16664 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 2.439 seconds (JVM running for 3.136)
+2023-04-22 00:25:29.039  INFO 16664 --- [http-nio-6001-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 00:25:29.040  INFO 16664 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 00:25:29.041  INFO 16664 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2023-04-22 00:25:30.256  WARN 16664 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:25:30.256  WARN 16664 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:28:04.361  INFO 22364 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 22364 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 00:28:04.363  INFO 22364 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 00:28:05.737  INFO 22364 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 00:28:05.761  INFO 22364 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 00:28:05.762  INFO 22364 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 00:28:06.096  INFO 22364 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 00:28:06.096  INFO 22364 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1680 ms
+2023-04-22 00:28:06.532  INFO 22364 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 00:28:06.540  INFO 22364 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 2.768 seconds (JVM running for 3.369)
+2023-04-22 00:28:12.382  INFO 22364 --- [http-nio-6001-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 00:28:12.385  INFO 22364 --- [http-nio-6001-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 00:28:12.388  INFO 22364 --- [http-nio-6001-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2023-04-22 00:28:13.642  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:28:13.642  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:28:30.013  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:28:30.013  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:30:11.879  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:32:34.274  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:33:35.743  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:33:52.959  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:34:08.865  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:36:21.135  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:36:21.238 ERROR 22364 --- [http-nio-6001-exec-9] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:37:49.437  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:37:49.452 ERROR 22364 --- [http-nio-6001-exec-1] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:37:54.806  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:38:08.282  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:40:40.444  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:40:40.490 ERROR 22364 --- [http-nio-6001-exec-6] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:42:15.901  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:42:37.413  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:42:37.428 ERROR 22364 --- [http-nio-6001-exec-1] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 00:45:38.910  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:46:13.183  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:46:26.078  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:47:12.854  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:47:25.851  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:48:25.224  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:48:29.681  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:48:38.607  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:48:42.495  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:49:06.142  WARN 22364 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:49:06.145  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:50:29.546  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:50:32.093  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:50:33.670  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:20.632  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:20.634  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:26.728  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:29.715  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:29.724  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:37.384  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:40.372  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:51:40.373  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:53:38.402  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:53:38.404  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:55:13.209  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 00:55:13.209  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:00:44.013  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:00:45.599  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:00:45.605  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:02:05.469  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:02:06.884  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:02:08.669  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:02:13.260  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:03:32.693  WARN 22364 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:03:32.693  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:18.847  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:20.339  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:22.594  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:24.347  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:26.166  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:05:26.171  WARN 22364 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:42.067  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:43.818  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:48.210  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:51.496  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:54.905  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:06:54.919 ERROR 22364 --- [http-nio-6001-exec-1] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 01:06:59.715  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:01.391  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:02.954  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:04.246  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:09.294  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:13.513  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:13.526 ERROR 22364 --- [http-nio-6001-exec-10] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 01:07:30.516  WARN 22364 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:07:39.138  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:10:18.231  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:10:20.970  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:10:43.242  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:10:54.850  WARN 22364 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:11:04.798  WARN 22364 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:11:04.814 ERROR 22364 --- [http-nio-6001-exec-3] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 01:14:53.802  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:14:56.026  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:14:56.974  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:14:57.634  WARN 22364 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:14:58.378  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:14:58.391 ERROR 22364 --- [http-nio-6001-exec-9] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 01:15:34.871  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:15:37.759  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:15:38.266  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:15:38.709  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 01:15:38.725 ERROR 22364 --- [http-nio-6001-exec-5] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 09:58:34.489  WARN 22364 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 09:58:34.494 ERROR 22364 --- [http-nio-6001-exec-6] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 09:58:41.881  WARN 22364 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 09:58:41.885 ERROR 22364 --- [http-nio-6001-exec-9] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 10:00:30.037  WARN 22364 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 10:00:32.235  WARN 22364 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 10:00:33.485  WARN 22364 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 10:00:34.081  WARN 22364 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 10:00:34.707  WARN 22364 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 10:00:34.715 ERROR 22364 --- [http-nio-6001-exec-7] c.m.p.exceps.GlobalExceptionHandle       : Exception异常信息
+2023-04-22 10:41:36.416  INFO 20136 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 20136 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 10:41:36.420  INFO 20136 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 10:41:38.193  INFO 20136 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 10:41:38.210  INFO 20136 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 10:41:38.211  INFO 20136 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 10:41:38.449  INFO 20136 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 10:41:38.450  INFO 20136 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1988 ms
+2023-04-22 10:41:38.952  INFO 20136 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 10:41:38.982  INFO 20136 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 3.42 seconds (JVM running for 4.127)
+2023-04-22 10:41:53.374  INFO 20136 --- [http-nio-6001-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 10:41:53.375  INFO 20136 --- [http-nio-6001-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 10:41:53.377  INFO 20136 --- [http-nio-6001-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2023-04-22 10:41:54.709  WARN 20136 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:14:23.611  INFO 9672 --- [main] c.m.platform1.Platform1Application       : Starting Platform1Application using Java 14 on LAPTOP-0A0DFPB4 with PID 9672 (D:\1filezy\agriculturalMachinery\platform1\target\classes started by 张丽 in D:\1filezy\agriculturalMachinery\platform1)
+2023-04-22 11:14:23.614  INFO 9672 --- [main] c.m.platform1.Platform1Application       : No active profile set, falling back to 1 default profile: "default"
+2023-04-22 11:14:24.750  INFO 9672 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 6001 (http)
+2023-04-22 11:14:24.784  INFO 9672 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-04-22 11:14:24.785  INFO 9672 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.63]
+2023-04-22 11:14:24.993  INFO 9672 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-04-22 11:14:24.993  INFO 9672 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1334 ms
+2023-04-22 11:14:25.449  INFO 9672 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 6001 (http) with context path ''
+2023-04-22 11:14:25.463  INFO 9672 --- [main] c.m.platform1.Platform1Application       : Started Platform1Application in 2.486 seconds (JVM running for 3.325)
+2023-04-22 11:30:44.947  INFO 9672 --- [http-nio-6001-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-04-22 11:30:44.948  INFO 9672 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-04-22 11:30:44.950  INFO 9672 --- [http-nio-6001-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2023-04-22 11:30:46.189  WARN 9672 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:30:46.240  WARN 9672 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:30:52.404  WARN 9672 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:05.700  WARN 9672 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:13.740  WARN 9672 --- [http-nio-6001-exec-7] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:17.982  WARN 9672 --- [http-nio-6001-exec-9] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:24.453  WARN 9672 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:34.503  WARN 9672 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:37:43.951  WARN 9672 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:38:10.768  WARN 9672 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:43:45.749  WARN 9672 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:44:03.446  WARN 9672 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:44:46.344  WARN 9672 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:48:18.392  WARN 9672 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:49:05.543  WARN 9672 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:49:17.022  WARN 9672 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:52:57.292  WARN 9672 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:24.029  WARN 9672 --- [http-nio-6001-exec-2] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:38.421  WARN 9672 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:39.511  WARN 9672 --- [http-nio-6001-exec-5] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:41.510  WARN 9672 --- [http-nio-6001-exec-6] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:47.918  WARN 9672 --- [http-nio-6001-exec-8] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:53.944  WARN 9672 --- [http-nio-6001-exec-10] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:53:59.466  WARN 9672 --- [http-nio-6001-exec-1] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:54:35.677  WARN 9672 --- [http-nio-6001-exec-4] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.
+2023-04-22 11:54:35.679  WARN 9672 --- [http-nio-6001-exec-3] c.m.s.jdbc.internals.TDS.Channel         : TLSv1 was negotiated. Please update server and client to use TLSv1.2 at minimum.

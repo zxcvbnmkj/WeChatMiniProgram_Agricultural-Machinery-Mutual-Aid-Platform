@@ -1,0 +1,60 @@
+{
+  "pages":[
+    "pages/searchMachine/searchMachine",
+    "pages/searchWork/searchWork",
+    "pages/message/message",
+    "pages/me/me",
+    "pages/search/search",
+    "pages/searchTwo/searchTwo",
+    "pages/login/login",
+    "pages/submitMachine/submitMachine",
+    "pages/submitWork/submitWork",
+    "pages/myInfo/myInfo",
+    "pages/myOrder/myOrder",
+    "pages/myCollection/myCollection",
+    "pages/mytest/mytest",
+    "pages/mySubmit/mySubmit",
+    "pages/aboutPlatform/aboutPlatform",
+    "pages/shield/shield"
+  ],
+  "window":{
+    "backgroundTextStyle":"dark",
+    "navigationBarBackgroundColor": "#5864BA",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle":"black",
+    "navigationStyle": "custom",
+    "enablePullDownRefresh":true,
+    "backgroundColor": "#ffffff"
+  },
+  "sitemapLocation": "sitemap.json",
+  "tabBar": {
+    "custom": true,
+    "list": [
+      {"pagePath":"pages/searchWork/searchWork","text": "找农活",
+      "iconPath": "./image/tabBar/searchWork.png",
+      "selectedIconPath": "./image/tabBar/searchWorkSelected.png"},
+
+      {"pagePath":"pages/searchMachine/searchMachine","text": "找农机",
+      "iconPath": "./image/tabBar/searchMachine.png",
+       "selectedIconPath": "./image/tabBar/找农机-选中.jpg"},
+
+      
+    {"pagePath":"pages/message/message","text": "消息",
+      "iconPath": "image/tabBar/message.png",
+    "selectedIconPath": "image/tabBar/messageSelected.png"},
+
+    {"pagePath":"pages/me/me","text": "我的",
+      "iconPath": "image/tabBar/me.png",
+    "selectedIconPath": "image/tabBar/meSelect.png"}
+    ],
+    "selectedColor": "green",
+    "backgroundColor": "#E4DEF9"
+},
+"usingComponents": {
+  "van-overlay": "@vant/weapp/overlay/index",
+  "van-tabbar": "@vant/weapp/tabbar/index",
+  "van-tabbar-item": "@vant/weapp/tabbar-item/index",
+  "van-popup": "@vant/weapp/popup/index",
+  "van-empty": "@vant/weapp/empty/index"
+}
+}

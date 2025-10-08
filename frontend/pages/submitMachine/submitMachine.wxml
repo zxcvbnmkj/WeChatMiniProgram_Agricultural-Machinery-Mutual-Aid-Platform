@@ -1,0 +1,24 @@
+<view class="TBtotal"> 
+  <view class="arrow" bindtap="goBack"></view>
+   <view class="TBtext"> 
+    <text>农机信息</text>
+   </view>
+</view>
+
+<form bindsubmit="formsub">
+ <view wx:for="{{submitList}}">
+    <view class="submitItem">
+      <view>
+      <text>{{item.title}} :</text>
+    </view >
+    <view  class="input"  >
+    <!-- value是输入框的初始内容,placeholder是当输入框为空时的占位符，value="{{initValue}}"使得点击提交之后，会把原来填写的数据清空 -->
+      <input placeholder="输入框" type="text" name="{{item.inputName}}" value="{{initValue}}"
+      placeholder-class="placeholder-style"/>
+    </view>
+    </view>
+ </view>
+
+ 
+<button form-type="submit" type="primary">提交</button> 
+</form>

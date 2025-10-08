@@ -1,0 +1,4 @@
+1,逆向生成
+2，修改两个mapper
+3,在DBconfig中添加Mapper的名字
+4，调用接口

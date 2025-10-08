@@ -1,0 +1,58 @@
+<!-- 如果缓存中有用户信息，就显示以下页面 -->
+<view class="meLogin"  wx:if="{{userInfo.avatarUrl}}">
+  <image class="userPhoto" src="{{userInfo.avatarUrl}}"/>
+    <text class="userName">{{userInfo.nickName}}</text>
+  
+  <image class="topBG" src="/image/meBGselected.jpg"/>
+  <image class="fade" src="/image/模糊背景.jpg"/>
+ 
+<view class="totalBox">
+    <!-- 第一个盒子 -->
+<view class="fatherBox">
+  <navigator class="box" wx:for="{{firstBox}}" url="/pages/mySubmit/mySubmit?title={{item.name}}&&http={{item.http}}">
+    <image src="{{item.image}}"/>
+    <text>{{item.name}}</text>
+  </navigator>
+</view>
+<!-- 第二个盒子 -->
+      <view class="middleBox" > 
+         <navigator wx:for="{{middileBar}}" url="{{item.pageUrl}}">
+            <image src="{{item.path}}"/>
+            <text>{{item.name}}</text>
+         </navigator>
+      </view> 
+<!-- 第三个盒子 -->
+      <view class="lastBox">
+          <view wx:for="{{LoginBars}}" class="BarsItem" data-name="{{item}}" bindtap="thirdBox">
+             <text  >{{item}}</text>
+             <view class="arrow"></view>
+          </view>
+      </view>
+
+  </view>
+  <submitBar></submitBar>
+</view>
+
+
+<!-- 如果没有用户信息，则显示登录页面 -->
+<view class="meNOlogin" wx:else>
+  <view class="headPicture">
+    <image src="/image/头像-未登录.png"/>
+  </view>
+  <view class="bg">
+    <image src="/image/我的-未登录.jpg"/>
+  </view>
+  <view class="contain">
+    <navigator class="loginText" url="/pages/login/login">
+      <text>立即登录</text>
+    </navigator>
+    <view wx:for="{{noLoginBars}}" class="BarsItem" data-name="{{item}}" bindtap="meNOloginTap">
+        <text>{{item}}</text>
+        <view class="arrow"></view>
+    </view>
+  </view>
+</view>
+
+
+
+
